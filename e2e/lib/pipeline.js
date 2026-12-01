@@ -104,13 +104,13 @@ async function idleState() {
  * Wait until the collection stays idle for `quietMs`.
  *
  * @param {Object} [opts={}] - Options.
- * @param {number} [opts.quietMs] - How long idle must hold (default E2E_QUIET_MS or 90s:
- *   three 30s sensor ticks).
+ * @param {number} [opts.quietMs] - How long idle must hold (default E2E_QUIET_MS or 30s:
+ *   one 15s sensor tick plus margin).
  * @param {number} [opts.timeout] - Overall timeout (default config.timing.process).
  * @returns {Promise<void>}
  */
 async function waitForQuiet(opts = {}) {
-  const quietMs = opts.quietMs ?? Number(process.env.E2E_QUIET_MS || 90000);
+  const quietMs = opts.quietMs ?? Number(process.env.E2E_QUIET_MS || 30000);
   let idleSince = null;
   await waitFor(async () => {
     const state = await idleState();
@@ -123,7 +123,7 @@ async function waitForQuiet(opts = {}) {
   }, {
     label: `collection idle for ${Math.round(quietMs / 1000)}s`,
     timeout: opts.timeout ?? config.timing.process,
-    interval: Math.min(config.timing.interval, 10000),
+    interval: Math.min(config.timing.interval, 5000),
     failFast: failFastFrom(),
   });
 }
