@@ -47,11 +47,10 @@ The e2e stacks run as their own compose projects, `argonath-e2e` and `dc-showcas
 To run a single spec, use `npx mocha specs/00-preflight.test.js`. Specs after 00 depend on the ones before them.
 
 `cmds/e2e/up.sh` starts argonath-e2e with `argonath-deployment/compose/local-dev/compose.e2e.yaml` layered on. That file makes the following changes:
-- Sensors start running, and they tick every 30s instead of every 300s.
-- The cask-audit settle window drops to 30s.
+- Sensors start running, and they tick every 30s instead of their defaults.
 - Discovery and publishing are scoped to the `e2e-testing` tag (plus the `e2e-testing-bronze` control tag), publishing to the `digital-dev` gold project.
 
-A full run takes roughly 15–30 minutes. Most of that is Preservica ingest and the settle and sensor windows.
+A full run takes roughly 15–30 minutes. Most of that is Preservica ingest and the sensor windows.
 
 Sensors start running only on a fresh Dagster instance. If you switched a sensor off in the UI, Dagster keeps it off, so switch it back on.
 

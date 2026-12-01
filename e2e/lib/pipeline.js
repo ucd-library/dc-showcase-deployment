@@ -5,7 +5,7 @@
  * - assertNoFailures() is the fail-fast hook every stage runs on each poll.
  * - waitForQuiet() is the "done" check before asserting final state: nothing
  *   queued and nothing running, holding steady across a window longer than
- *   the cask-audit settle time plus a sensor tick.
+ *   a couple of sensor ticks.
  *
  * @module pipeline
  */
@@ -105,7 +105,7 @@ async function idleState() {
  *
  * @param {Object} [opts={}] - Options.
  * @param {number} [opts.quietMs] - How long idle must hold (default E2E_QUIET_MS or 90s:
- *   settle 30s + two 30s sensor ticks).
+ *   three 30s sensor ticks).
  * @param {number} [opts.timeout] - Overall timeout (default config.timing.process).
  * @returns {Promise<void>}
  */
