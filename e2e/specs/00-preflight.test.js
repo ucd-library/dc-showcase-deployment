@@ -68,7 +68,7 @@ describe('00 preflight', function() {
     const sensors = Object.fromEntries((await listSensors(dagster)).map(s => [s.name, s]));
     for (const name of PIPELINE_SENSORS) {
       assert.equal(sensors[name]?.status, 'RUNNING', `${name} is not running`);
-      assert.ok(sensors[name].minIntervalSeconds <= 30, `${name} ticks every ${sensors[name].minIntervalSeconds}s`);
+      assert.ok(sensors[name].minIntervalSeconds <= 15, `${name} ticks every ${sensors[name].minIntervalSeconds}s`);
     }
   });
 
@@ -79,7 +79,7 @@ describe('00 preflight', function() {
     const { stdout } = await promisify(execFile)('docker', [
       'compose', '-p', config.compose.argonathProject, 'exec', '-T', 'dagster-daemon', 'env',
     ]).catch(e => ({ stdout: `docker failed: ${e.message}` }));
-    assert.match(stdout, /ARGONATH_SENSOR_INTERVAL_SECONDS=30/, 'start the stack with cmds/e2e/up.sh');
+    assert.match(stdout, /ARGONATH_SENSOR_INTERVAL_SECONDS=15\b/, 'start the stack with cmds/e2e/up.sh');
     assert.match(stdout, new RegExp(`DIGTK_SHOWCASE_PUBLISH_TAG=${config.publishTag}`));
   });
 });

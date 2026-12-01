@@ -47,11 +47,10 @@ The e2e stacks run as their own compose projects, `argonath-e2e` and `dc-showcas
 To run a single spec, use `npx mocha specs/00-preflight.test.js`. Specs after 00 depend on the ones before them.
 
 `cmds/e2e/up.sh` starts argonath-e2e with `argonath-deployment/compose/local-dev/compose.e2e.yaml` layered on. That file makes the following changes:
-- Sensors start running, and they tick every 30s instead of every 300s.
-- The cask-audit settle window drops to 30s.
+- Sensors start running, and they tick every 15s instead of their defaults.
 - Discovery and publishing are scoped to the `e2e-testing` tag (plus the `e2e-testing-bronze` control tag), publishing to the `digital-dev` gold project.
 
-A full run takes roughly 15–30 minutes. Most of that is Preservica ingest and the settle and sensor windows.
+A full run takes roughly 15–30 minutes. Most of that is Preservica ingest and the sensor windows.
 
 Sensors start running only on a fresh Dagster instance. If you switched a sensor off in the UI, Dagster keeps it off, so switch it back on.
 
@@ -68,7 +67,7 @@ Sensors start running only on a fresh Dagster instance. If you switched a sensor
 | `E2E_OIDC_TOKEN_URL` / `E2E_OIDC_CLIENT_ID` / `E2E_OIDC_CLIENT_SECRET` | (none) | Alternative to the token: a client-credentials service account |
 | `E2E_PG_*`, `E2E_ES_URL`, `E2E_CASK_API_URL`, `DAGSTER_URL`, `E2E_DCS_URL` | local-dev ports | Endpoints (see `config.js`) |
 | `E2E_TIMEOUT_INGEST_MS` / `_STAGE_MS` / `_PROCESS_MS` | 15m / 10m / 20m | Per-stage timeouts |
-| `E2E_QUIET_MS` | 90s | How long the collection must stay idle before final assertions |
+| `E2E_QUIET_MS` | 30s | How long the collection must stay idle before final assertions |
 | `E2E_KEEP` | `false` | Skip cleanup, so you can inspect the state |
 | `E2E_ARGONATH_COMPOSE_PROJECT` / `E2E_DCS_COMPOSE_PROJECT` | `argonath-e2e` / `dc-showcase-e2e` | Compose projects, used for logs, the daemon env check, and running `bin/set-visibility.js` |
 | `E2E_UPDATE_SNAPSHOTS` | `false` | Rewrite `specs/__snapshots__` |
