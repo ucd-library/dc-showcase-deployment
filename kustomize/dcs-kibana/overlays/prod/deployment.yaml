@@ -5,5 +5,10 @@ metadata:
 spec:
   template:
     spec:
+      containers:
+      - name: service
+        env:
+        - name: SERVER_PUBLICBASEURL
+          value: "https://argonath.library.ucdavis.edu/kibana"
       nodeSelector:
         intended-for: argonath-prod-frontend

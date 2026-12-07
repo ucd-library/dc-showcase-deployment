@@ -31,3 +31,8 @@ spec:
           value: "false"
         - name: telemetry.enabled
           value: "false"
+        # served under argonath's gateway at /kibana
+        - name: SERVER_BASEPATH
+          value: "/kibana"
+        - name: SERVER_REWRITEBASEPATH
+          value: "true"
