@@ -16,4 +16,4 @@ docker compose -f compose/local-dev/compose.yaml -p ${DCS_COMPOSE_PROJECT:-dc-sh
 
 echo "Digital Collection Showcase deployment (local-dev) is up and running."
 echo " - Site (gateway)   : http://localhost:8000"
-echo " - Kibana URL       : http://localhost:5601"
+echo " - Kibana URL       : http://localhost:4000/kibana (or http://localhost:5601/kibana)"
