@@ -57,6 +57,9 @@ spec:
           value: "dcs-elasticsearch"
         - name: ES_PORT
           value: "9200"
+        # index version the site reads (<model>-<version>)
+        - name: ES_SCHEMA_VERSION
+          value: "1.0.0"
         - name: PG_PASSWORD
           valueFrom:
             secretKeyRef:

@@ -10,7 +10,7 @@ import config from '../config.js';
  * Send a request to Elasticsearch.
  *
  * @param {string} method - HTTP method.
- * @param {string} path - Path, e.g. '/item-read/_search'.
+ * @param {string} path - Path, e.g. '/item-1.0.0/_search'.
  * @param {Object} [body] - JSON body.
  * @returns {Promise<Object>} Parsed response.
  */

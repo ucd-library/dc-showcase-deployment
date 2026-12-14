@@ -35,6 +35,8 @@ const env = { ...process.env };
 for (const [key, value] of Object.entries(fileEnv)) {
   if ((key.startsWith('PRESERVICA_') || key === 'E2E_PRESERVICA_PARENT_REF') && env[key] === undefined) env[key] = value;
 }
+// schema version of the indexes the site reads
+const esSchemaVersion = env.ES_SCHEMA_VERSION || '1.0.0';
 
 /**
  * Read a number env var.
@@ -85,9 +87,10 @@ const config = {
 
   es: {
     url: (env.E2E_ES_URL || 'http://localhost:9200').replace(/\/+$/, ''),
-    itemIndex: env.E2E_ES_ITEM_INDEX || 'item-read',
-    collectionIndex: env.E2E_ES_COLLECTION_INDEX || 'collection-read',
-    pageSearchIndex: env.E2E_ES_PAGE_SEARCH_INDEX || 'page-search-read',
+    // the indexes the site reads, as in its compose ES_SCHEMA_VERSION
+    itemIndex: env.E2E_ES_ITEM_INDEX || `item-${esSchemaVersion}`,
+    collectionIndex: env.E2E_ES_COLLECTION_INDEX || `collection-${esSchemaVersion}`,
+    pageSearchIndex: env.E2E_ES_PAGE_SEARCH_INDEX || `page-search-${esSchemaVersion}`,
   },
 
   dagster: {
