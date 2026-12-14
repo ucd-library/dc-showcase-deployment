@@ -76,6 +76,8 @@ services:
       - IIIF_HOST=http://iiif
       - ES_HOST=elasticsearch
       - ES_PORT=9200
+      # index version the site reads (<model>-<version>)
+      - ES_SCHEMA_VERSION=${ES_SCHEMA_VERSION:-1.0.0}
       # argonath writes yearPublishedStart/End for every dated item
       - USE_DATE_RANGE_FIELDS=true
     volumes:

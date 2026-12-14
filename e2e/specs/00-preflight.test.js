@@ -45,7 +45,7 @@ describe('00 preflight', function() {
     await pg.query('SELECT 1 FROM dcf_edits.collection_edit LIMIT 1', [], { database: config.pg.dcfDatabase });
   });
 
-  it('reaches Elasticsearch with the showcase read aliases', async function() {
+  it('reaches Elasticsearch with the showcase read indexes', async function() {
     for (const index of [config.es.itemIndex, config.es.collectionIndex, config.es.pageSearchIndex]) {
       const res = await es.request('GET', `/${index}/_count`);
       assert.ok(res.count !== undefined, `${index}: ${JSON.stringify(res)}`);
