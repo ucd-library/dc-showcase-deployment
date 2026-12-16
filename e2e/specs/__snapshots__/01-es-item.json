@@ -55,14 +55,14 @@
             "height": "64",
             "width": "64"
           },
-          "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/large.jpg"
+          "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/large.jpg"
         },
         "medium": {
           "size": {
             "height": "64",
             "width": "64"
           },
-          "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/medium.jpg"
+          "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/medium.jpg"
         },
         "ocr": {
           "imageSize": "large",
@@ -70,17 +70,17 @@
             "height": "64",
             "width": "64"
           },
-          "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/ocr/ocr.djvu"
+          "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/ocr/ocr.djvu"
         },
         "small": {
           "size": {
             "height": "64",
             "width": "64"
           },
-          "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/small.jpg"
+          "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/small.jpg"
         },
         "tiled": {
-          "iiif": "/iiif/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/tiled.tif"
+          "iiif": "/iiif/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/tiled.tif"
         }
       }
     }
@@ -93,14 +93,14 @@
           "height": "64",
           "width": "64"
         },
-        "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/large.jpg"
+        "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/large.jpg"
       },
       "medium": {
         "size": {
           "height": "64",
           "width": "64"
         },
-        "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/medium.jpg"
+        "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/medium.jpg"
       },
       "ocr": {
         "imageSize": "large",
@@ -108,17 +108,17 @@
           "height": "64",
           "width": "64"
         },
-        "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/ocr/ocr.djvu"
+        "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/ocr/ocr.djvu"
       },
       "small": {
         "size": {
           "height": "64",
           "width": "64"
         },
-        "url": "/cask/api/fs/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/small.jpg"
+        "url": "/cask/api/fs/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/small.jpg"
       },
       "tiled": {
-        "iiif": "/iiif/silver/preservica/<runId>/latest/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/tiled.tif"
+        "iiif": "/iiif/gold/digital-dev/collections/<runId>/tree/<runId>-item-one/public-frontend-derivatives/images/tiny-1.jpg/images/tiled.tif"
       }
     }
   },

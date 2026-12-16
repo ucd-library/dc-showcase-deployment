@@ -49,8 +49,6 @@ spec:
           value: "http://cask:3001/cask"
         - name: CASKFS_GOLD_BASE_PATH
           value: "/gold/digital-prod"
-        - name: CASKFS_USER
-          value: "dcs-gateway"
         - name: LOG_LEVEL
           value: "info"
         - name: OIDC_BASE_URL
