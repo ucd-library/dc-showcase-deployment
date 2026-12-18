@@ -14,7 +14,6 @@ services:
       - IIIF_BASE_PATH=/fcgi-bin/iipsrv.fcgi?IIIF=
       - CASKFS_URL=http://cask:3001/cask
       - CASKFS_GOLD_BASE_PATH=${CASK_GOLD_BASE_PATH:-/gold/digital-dev}
-      - CASKFS_USER=dcs-gateway
       - LOG_LEVEL=debug
     volumes:
       - ../../../dc-showcase/services/gateway/lib:/service/lib
@@ -72,6 +71,8 @@ services:
       - CASK_URL=http://cask:3001
       - CASK_PATH_PREFIX=/cask
       - CASK_USER=${CASK_USER:-dc-dev-service}
+      # cask admin, for collection visibility ACLs
+      - CASK_ADMIN_USER=dcs-gateway
       - CASK_GOLD_BASE_PATH=${CASK_GOLD_BASE_PATH:-/gold/digital-dev}
       - IIIF_HOST=http://iiif
       - ES_HOST=elasticsearch

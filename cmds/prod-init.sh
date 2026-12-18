@@ -9,7 +9,8 @@
 #
 # Run after argonath's own init (argonath-deployment's cmds/prod-init.sh): it
 # creates the dcf database, the cask tables and the dcs-gateway cask admin
-# role this job depends on.
+# role this job depends on. The job runs as dcs-gateway to seed gold and mark
+# static-assets/ and elasticsearch/ public. The public gateway no longer uses it.
 #
 # Jobs are immutable, so kustomize/init is not listed in .cork-kube-config's
 # services; this script deletes any previous init Job before applying.

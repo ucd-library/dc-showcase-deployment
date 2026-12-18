@@ -47,6 +47,9 @@ spec:
           value: "/cask"
         - name: CASK_USER
           value: "dc-prod-service"
+        # cask admin, for collection visibility ACLs
+        - name: CASK_ADMIN_USER
+          value: "dcs-gateway"
         - name: CASK_GOLD_BASE_PATH
           value: "/gold/digital-prod"
         - name: OIDC_CLIENT_ID
