@@ -7,6 +7,6 @@ spec:
     spec:
       containers:
         - name: service
-          image: us-west1-docker.pkg.dev/argonath-508815/pub/dcs-gateway:main
+          image: us-west1-docker.pkg.dev/argonath-508815/pub/dcs-gateway:0.0.1
       nodeSelector:
         intended-for: argonath-prod-frontend

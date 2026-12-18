@@ -23,7 +23,7 @@ spec:
                       - es-quorum
       containers:
         - name: elasticsearch
-          image: us-west1-docker.pkg.dev/argonath-508815/pub/dcs-elastic-search:main
+          image: us-west1-docker.pkg.dev/argonath-508815/pub/dcs-elastic-search:0.0.1
   volumeClaimTemplates:
     - metadata:
         name: data
